@@ -4,7 +4,7 @@
 
 A single out-of-office auto-reply line, 200 characters or fewer.
 
-Bounty: https://make.fun/bounty/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d
+Bounty: [make.fun bounty page](https://make.fun/bounty/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d)
 
 ## The line
 
